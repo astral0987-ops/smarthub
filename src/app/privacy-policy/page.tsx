@@ -1,0 +1,16 @@
+import Link from "next/link";
+
+export default function PrivacyPolicyPage() {
+  return (
+    <main className="mx-auto max-w-4xl px-4 py-12 text-slate-200">
+      <Link href="/" className="text-sm text-emerald-400 hover:underline">
+        ← Home / হোম
+      </Link>
+      <h1 className="mt-4 text-3xl font-bold text-white">Privacy Policy</h1>
+      <p className="mt-4 leading-relaxed text-slate-300">
+        SmartHub runs calculations directly in your browser and third-party ad partners like
+        Google AdSense may use cookies to serve relevant ads.
+      </p>
+    </main>
+  );
+}
